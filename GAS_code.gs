@@ -1,7 +1,9 @@
 // --- 1. 設定區 ---
 // 從 Apps Script 指令碼屬性讀取 Line Channel Access Token，避免將 Secret 寫入程式碼。
 const CHANNEL_ACCESS_TOKEN = PropertiesService.getScriptProperties().getProperty('CHANNEL_ACCESS_TOKEN');
-const SPREADSHEET_ID = '1yy0OSNl1GDyv9w71BPmUlb3LCIN11vSMU9NGAFmBocQ';
+// 試算表 ID 同樣從指令碼屬性讀取，避免將識別資訊寫入公開程式碼。
+// 使用前請在 Apps Script 專案設定中新增指令碼屬性 SPREADSHEET_ID。
+const SPREADSHEET_ID = PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');
 const SHEET_NAME = '工作表1'; 
 const PRODUCT_DB_SHEET = '商品清單'; 
 
